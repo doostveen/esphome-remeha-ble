@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+- **Fix: handshake stopped on a GTW-35 gateway.** After authorization the component
+  reads 0x582A on node ff. The appliances seen so far refuse that read; a GTW-35 on a
+  Tzerra Ace answers it with a value, which the handshake did not expect ("unexpected
+  canip msg cls=0x00 step=0x01"), so polling never started. Both answers now continue
+  the handshake.
+
 ## v2.2.3 (2026-11-27)
 
 - **Fix: many entities got no values.** All bulk objects went out in one GetList. With

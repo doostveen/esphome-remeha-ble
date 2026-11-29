@@ -780,7 +780,11 @@ void RemehaBle::canip_handshake_(const std::vector<uint8_t> &m) {
     ESP_LOGI(TAG, ">> canip: authorized - follow-up");
     st_ = ST_CANIP_WAIT_RX6;
     write_raw_(h_canip_w_, f, sizeof(f));
-  } else if (cls == 0x00 && step == 0x02) {
+  } else if (cls == 0x00 && (step == 0x02 || (step == 0x01 && st_ == ST_CANIP_WAIT_RX6))) {
+    // Answer to the follow-up read (0x582A:0 on node ff): the boilers and heat
+    // pumps seen so far refuse it (op 0x02, abort), a GTW-35 gateway on a Tzerra
+    // Ace answers it with a value (op 0x01). Either way the follow-up is done.
+    if (step == 0x01) ESP_LOGI(TAG, ">> canip: follow-up answered %s", tohex(m.data(), m.size()).c_str());
     // second authorization, as the PRO app does (see above)
     static const uint8_t body[7] = {0x01, 0x02, 0x00, 0x00, 0x02, 0x00, 0x00};
     ESP_LOGI(TAG, ">> canip 02.00: session start");
