@@ -16,7 +16,8 @@ ESPHome-YAML.
   Bluetooth**-Modul (meldet sich als `EHC-...`, z. B. Confida 40) und dem **GTW-IoT
   Home-Hub** (meldet sich als `GTW-IOT_...`, z. B. Confida 10). Die Komponente erkennt
   den Weg selbst.
-- Getestet mit einer Remeha Confida 40. Andere Remeha-Geräte mit demselben Protokoll
+- Getestet mit einer Remeha Confida 40. Laut Nutzern funktioniert es auch mit einer Remeha
+  Tzerra Ace 39c mit GTW-35-Gateway. Andere Remeha-Geräte mit demselben Protokoll
   (EHC-Regler) sollten ebenfalls funktionieren; berichte deine Erfahrung gern in einem
   Issue.
 - Nutzung auf eigene Gefahr. Dieses Projekt steht in keiner Verbindung zu Remeha.

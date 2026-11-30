@@ -14,8 +14,9 @@ web page, the **configurator**, turns your choice into a complete ESPHome YAML.
 - Works with both Bluetooth routes Remeha uses: the **built-in Bluetooth** module
   (advertises as `EHC-...`, e.g. Confida 40) and the **GTW-IoT home hub** (advertises as
   `GTW-IOT_...`, e.g. Confida 10). The component recognises the route by itself.
-- Tested on a Remeha Confida 40. Other Remeha appliances that speak the same protocol
-  (EHC controller) are expected to work; please report your experience in an issue.
+- Tested on a Remeha Confida 40. Also reported working on a Remeha Tzerra Ace 39c with a
+  GTW-35 gateway. Other Remeha appliances that speak the same protocol (EHC controller)
+  are expected to work; please report your experience in an issue.
 - Use at your own risk. This project is not affiliated with Remeha.
 
 ![The configurator on the ESP](docs/images/configurator.png)
