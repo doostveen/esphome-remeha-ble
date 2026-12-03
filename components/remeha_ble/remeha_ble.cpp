@@ -1201,7 +1201,7 @@ void RemehaBle::parse_menu_block_(uint8_t node, const uint8_t *d, size_t len) {
 struct KnownAppliance { uint32_t article; const char *name; };
 static const KnownAppliance KNOWN_APPLIANCES[] = {
   {7887477, "Remeha Confida 40"},
-  {7741497, "Remeha Elga Ace H4kW"}
+  {7741497, "Remeha Elga Ace H4kW DEV"}
 };
 
 void RemehaBle::handle_identification_(uint16_t index, const uint8_t *d, size_t len, bool ok) {
