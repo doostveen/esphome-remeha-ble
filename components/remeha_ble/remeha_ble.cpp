@@ -1421,6 +1421,7 @@ struct KnownAppliance { uint32_t article; const char *name; };
 static const KnownAppliance KNOWN_APPLIANCES[] = {
   {7887477, "Remeha Confida 40"},
   {7854722, "Remeha Elga Ace"},   // Elga Ace controlbox, same for the 4, 6 and 8 kW monoblock
+  {7741497, "Remeha Elga Ace H4kW"}
 };
 
 void RemehaBle::handle_identification_(uint16_t index, const uint8_t *d, size_t len, bool ok) {
